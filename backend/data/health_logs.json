@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2025-10-30 10:46:21",
+    "sugar_level": 148,
+    "water_intake": 1
+  },
+  {
+    "timestamp": "2025-10-30 10:46:32",
+    "sugar_level": 130,
+    "water_intake": 2
+  },
+  {
+    "timestamp": "2025-10-30 11:01:38",
+    "sugar_level": 149,
+    "water_intake": 3
+  },
+  {
+    "timestamp": "2025-10-31 11:34:44",
+    "sugar_level": 65,
+    "water_intake": 3
+  }
+]
